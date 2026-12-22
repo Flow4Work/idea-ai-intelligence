@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-22",
+  "source": "https://www.idea.ai",
+  "sourceRead": "2026-12-22T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 850000000,
+  "perkOpens": 300000000,
+  "registeredUsers": 850000000,
+  "livePerks": 25000000,
+  "monthlyVisitors": 1286331,
+  "monthlyOpens": 0,
+  "catalogueCount": 8,
+  "top": [
+    [
+      "idea ai",
+      2640
+    ],
+    [
+      "free ai video generator",
+      232470
+    ],
+    [
+      "ai video generator free",
+      134370
+    ],
+    [
+      "opus clip",
+      405820
+    ],
+    [
+      "kostenloses ki video tool",
+      280
+    ]
+  ],
+  "issues": [
+    {
+      "id": "pricing-ssr-shell",
+      "severity": "high",
+      "url": "https://www.idea.ai/pricing",
+      "title": "/pricing and /plans return empty SPA shells without SSR pricing or meta tags",
+      "titleKo": "/pricing 및 /plans 페이지가 SSR 가격 정보와 메타 태그 없이 빈 SPA 셸만 반환함",
+      "reproduce": "Fetch https://www.idea.ai/pricing, /plans, /vs, or /reviews directly with HTTP GET without executing client-side JavaScript.",
+      "reproduceKo": "클라이언트 JavaScript 실행 없이 https://www.idea.ai/pricing, /plans, /vs, /reviews를 HTTP GET으로 직접 조회.",
+      "observed": "Server returns a 4,945-byte HTML shell with empty <div id=\"root\"></div> and generic homepage title/description, unlike /about and /platform/pricing which are prerendered with structured schema.",
+      "observedKo": "/about 및 /platform/pricing과 달리 서버가 빈 <div id=\"root\"></div>와 일반 홈페이지 제목/설명만 담긴 4,945바이트 HTML 셸을 반환함.",
+      "impact": "Search engines, AI answer engines, and link previews cannot index idea.ai's consumer pricing tiers, comparison pages, or reviews.",
+      "impactKo": "검색엔진, AI 검색엔진, 링크 미리보기가 idea.ai의 소비자 요금제·비교 페이지·리뷰를 색인하지 못함.",
+      "recommendation": "Prerender /pricing, /plans, /vs, and /reviews with SSR HTML and Offer/FAQ JSON-LD matching /about and /platform/pricing.",
+      "recommendationKo": "/pricing, /plans, /vs, /reviews 페이지를 /about 및 /platform/pricing처럼 SSR HTML과 Offer/FAQ JSON-LD로 프리렌더링할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "pricing-anchor-fragmentation",
+      "severity": "high",
+      "url": "https://www.idea.ai/pricing",
+      "title": "Conflicting pricing anchors and trial tests across /about, homepage, and checkout",
+      "titleKo": "/about, 홈, 결제 플로우 간 상이한 가격 기준 및 체험판 테스트 혼재",
+      "reproduce": "Compare /about JSON-LD ('Plans start at $4.99 a month or $59.88 a year'), homepage copy ('620,000 Coins' 30-day free trial), and pricing-page bundle (Starter $19/mo, Plus $59/mo, Ultra $129/mo).",
+      "reproduceKo": "/about JSON-LD('월 $4.99 또는 연 $59.88부터'), 홈 문구('620,000 코인 30일 무료 체험'), pricing-page 번들(Starter $19/월, Plus $59/월, Ultra $129/월) 비교.",
+      "observed": "Multiple legacy/test SKUs coexist in production bundles (StudioAiYearlyV2 $59.88/yr, StudioAiMonthly999Trial1/3/7/30, Starter/Plus/Ultra $19-$129/mo), creating inconsistent entry price expectations and billing surprises noted on Trustpilot.",
+      "observedKo": "프로덕션 번들에 여러 체험판/가격 테스트 SKU($59.88/년, $9.99/월 1~30일 체험, Starter/Plus/Ultra $19~$129/월)가 혼재되어 진입 가격 혼선과 Trustpilot 상의 자동결제 불만을 유발함.",
+      "impact": "First-time buyers see $4.99/mo or free trial promises before encountering $19-$129/mo tiers or unexpected annual renewals, hurting conversion and trust.",
+      "impactKo": "신규 방문자가 $4.99/월 또는 무료 체험 문구를 보고 진입했다가 $19~$129/월 플랜이나 예기치 못한 연간 결제를 마주해 전환율과 신뢰도가 저하됨.",
+      "recommendation": "Standardize one canonical consumer tier table across /about, /, and /pricing, and clearly surface renewal price and trial length before card entry.",
+      "recommendationKo": "/about, /, /pricing 전반의 요금 체계를 단일 기준으로 통일하고, 카드 입력 전 체험 기간 및 갱신 금액을 명확히 고지할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "brand-identity-leakage",
+      "severity": "medium",
+      "url": "https://www.idea.ai/platform/pricing",
+      "title": "Creative Fabrica parent branding leaks in idea.ai API titles and client origins",
+      "titleKo": "idea.ai API 페이지 제목 및 클라이언트 엔드포인트에 모회사 Creative Fabrica 브랜드 노출",
+      "reproduce": "Inspect <title> tags on https://www.idea.ai/platform/pricing and /platform/models and origin URLs in idea-ai-entry JS.",
+      "reproduceKo": "https://www.idea.ai/platform/pricing 및 /platform/models의 <title> 태그와 idea-ai-entry JS 내 엔드포인트 도메인 확인.",
+      "observed": "Developer pages render '<title>GenAI API pricing | Creative Fabrica API</title>' and '<title>Explore AI image and video models | Creative Fabrica API</title>', while entry JS still points to teams-api.creativefabrica.com and coins.creativefabrica.com.",
+      "observedKo": "개발자 페이지 제목이 'Creative Fabrica API'로 표시되며, 클라이언트 JS 역시 teams-api.creativefabrica.com 및 coins.creativefabrica.com 도메인을 그대로 참조함.",
+      "impact": "Creates brand confusion for developers, affiliates, and B2B partners evaluating idea.ai as a standalone generative AI spinoff.",
+      "impactKo": "독립 AI 스핀오프로 idea.ai를 검토하는 개발자, 제휴 파트너 및 B2B 고객에게 브랜드 혼선을 야기함.",
+      "recommendation": "Update all /platform/* document titles, OAuth origins, and API hostnames to idea.ai branding.",
+      "recommendationKo": "모든 /platform/* 문서 제목과 OAuth/API 호스트명을 idea.ai 브랜드로 일원화할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "coin-unit-opacity",
+      "severity": "medium",
+      "url": "https://www.idea.ai/pricing",
+      "title": "Large coin allocations lack USD-equivalent transparency on consumer pages",
+      "titleKo": "소비자 페이지에서 대규모 코인 단위의 실제 달러 환산 가치 및 소모량 가시성 부족",
+      "reproduce": "Compare consumer coin quantities (198,000 / 620,000 / 1,470,000 coins) in pricing bundles with /platform/pricing model cost table.",
+      "reproduceKo": "소비자 요금제의 코인 수량(198,000 / 620,000 / 1,470,000 코인)을 /platform/pricing 모델별 단가표와 비교.",
+      "observed": "Consumer UI expresses allowances in hundreds of thousands of coins while individual models vary >350x in cost (from 40 coins for FLUX Schnell to 14,580 coins for FLUX 3 video or 24,700 coins for VEED Dubbing Pro), and only /platform/pricing discloses 1 coin = $0.0000712.",
+      "observedKo": "소비자 UI는 수십만 단위의 코인을 제시하지만 모델별 소모량이 40코인(FLUX Schnell)부터 14,580코인(FLUX 3 비디오), 24,700코인(VEED Dubbing Pro)까지 350배 이상 차이 나며, 1코인=$0.0000712 기준은 /platform/pricing에만 공개됨.",
+      "impact": "New creators struggle to compare idea.ai value against simpler credit systems at Runway, Krea, or OpenArt.",
+      "impactKo": "신규 크리에이터가 Runway, Krea, OpenArt의 직관적 크레딧 체계 대비 idea.ai의 가성비를 즉각 비교하기 어려움.",
+      "recommendation": "Show an interactive output calculator (images, 5s videos, audio tracks per tier) and per-model coin ranges directly on /pricing.",
+      "recommendationKo": "/pricing에 티어별 예상 생성 수량 계산기(이미지·5초 영상·오디오 기준)와 모델별 코인 범위를 직접 노출할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "missing-vaneform-domain-footprint",
+      "severity": "low",
+      "url": "https://www.idea.ai/about",
+      "title": "New spinoff domain lacks indexed third-party traffic visibility and uses outdated competitor framing",
+      "titleKo": "신규 분사 도메인의 외부 트래픽 색인 부재 및 구형 경쟁사 비교 프레임",
+      "reproduce": "Check https://vaneform.com/e/idea-ai (HTTP 404) and inspect studio.about.facts.rows.competitors on /about.",
+      "reproduceKo": "https://vaneform.com/e/idea-ai (HTTP 404) 확인 및 /about의 경쟁사 항목 문구 확인.",
+      "observed": "idea.ai has no standalone Vaneform traffic profile yet (while parent creativefabrica.com has 4.66M monthly visits), and /about lists Lumen5 and Canva as headline peers alongside Runway, Higgsfield, and Midjourney.",
+      "observedKo": "모회사 creativefabrica.com(월 466만 방문)과 달리 idea.ai 단독 Vaneform 트래픽 프로필이 아직 없으며, /about 경쟁사 목록에 Lumen5·Canva 같은 구형/범용 툴이 병기되어 있음.",
+      "impact": "Understates idea.ai's positioning against fast-growing multi-model AI studios like Higgsfield, OpenArt, Krea, and Fal.",
+      "impactKo": "Higgsfield, OpenArt, Krea, Fal 등 급성장 중인 멀티모달 AI 스튜디오 대비 차별화 포지셔닝이 약화됨.",
+      "recommendation": "Launch comparison landing pages at /vs/* targeting Higgsfield, OpenArt, Krea, Runway, and Leonardo.ai, and build direct branded search demand.",
+      "recommendationKo": "Higgsfield, OpenArt, Krea, Runway, Leonardo.ai를 겨냥한 /vs/* 비교 랜딩 페이지를 구축해 브랜드 검색 수요를 확보할 것.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "generations",
+      "labelKo": "누적 생성 수",
+      "display": "850M+",
+      "value": 850000000,
+      "sourceUrl": "https://www.idea.ai/about",
+      "quote": "850M+ Generations created (~6M Generations per day)"
+    },
+    {
+      "label": "videos",
+      "labelKo": "누적 비디오 생성 수",
+      "display": "300M+",
+      "value": 300000000,
+      "sourceUrl": "https://www.idea.ai/about",
+      "quote": "300M+ Videos created (~2M Videos per day)"
+    },
+    {
+      "label": "users",
+      "labelKo": "사용자 수",
+      "display": "25M+",
+      "value": 25000000,
+      "sourceUrl": "https://www.idea.ai/about",
+      "quote": "25M+ Users"
+    },
+    {
+      "label": "models",
+      "labelKo": "지원 AI 모델 수",
+      "display": "51",
+      "value": 51,
+      "sourceUrl": "https://www.idea.ai/platform/models",
+      "quote": "51 models across 15 providers"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "generations",
+    "registeredUsersKo": "누적 생성 수",
+    "perkOpensEn": "videos",
+    "perkOpensKo": "누적 비디오 생성 수",
+    "livePerksEn": "users",
+    "livePerksKo": "사용자 수",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "collectedAt": "2026-12-22",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/idea-ai",
+  "crosscheck": "",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 456606,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 1286331,
+      "mom": 181.7
+    }
+  ],
+  "channels": [
+    [
+      "Display ads",
+      "디스플레이 광고",
+      29.2
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      27.5
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      15.1
+    ],
+    [
+      "Email",
+      "이메일",
+      9.6
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      6.1
+    ],
+    [
+      "Social",
+      "소셜 미디어",
+      5.6
+    ],
+    [
+      "Search",
+      "검색",
+      5.2
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      1.7
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      28
+    ],
+    [
+      "India",
+      "인도",
+      9
+    ],
+    [
+      "Brazil",
+      "브라질",
+      6.8
+    ],
+    [
+      "Colombia",
+      "콜롬비아",
+      4.1
+    ],
+    [
+      "Indonesia",
+      "인도네시아",
+      4.1
+    ],
+    [
+      "Others",
+      "기타",
+      48
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 196,
+    "pagesPerVisit": 7.25,
+    "bounceRate": 40.36
+  },
+  "funnelSource": "https://job-boards.eu.greenhouse.io/creativefabrica/jobs/5033044101",
+  "terms": "https://www.idea.ai/about",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/idea.ai/overview/"
+  },
+  "targets": {
+    "visits": 2000000,
+    "bounceRate": 34,
+    "referralAI": 12
+  },
+  "baselineVisits": 1286331
+}

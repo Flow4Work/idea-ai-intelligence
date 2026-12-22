@@ -1,0 +1,163 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "idea.ai",
+      "domain": "idea.ai",
+      "visits": 1286331,
+      "mom": 181.7,
+      "search": 5.2,
+      "direct": 27.5,
+      "source": "https://vaneform.com/e/idea-ai",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Higgsfield",
+      "domain": "higgsfield.ai",
+      "visits": 48030000,
+      "mom": 1.91,
+      "search": 18.2,
+      "direct": 55.1,
+      "source": "https://vaneform.com/e/higgsfield-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI-native video and image creative suite focused on cinematic camera control, visual effects, and creator workflows."
+    },
+    {
+      "name": "OpenArt",
+      "domain": "openart.ai",
+      "visits": 13870000,
+      "mom": 11.87,
+      "search": 22.8,
+      "direct": 28.5,
+      "source": "https://vaneform.com/e/openart-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Multi-model AI creator studio offering image, video, audio generation, consistent characters, and workflow templates."
+    },
+    {
+      "name": "SeaArt AI",
+      "domain": "seaart.ai",
+      "visits": 12390000,
+      "mom": -21.01,
+      "search": 17.9,
+      "direct": 67.7,
+      "source": "https://vaneform.com/e/seaart-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Consumer AI creativity community and generation hub for images, video, character chat, and workflow apps."
+    },
+    {
+      "name": "Artlist",
+      "domain": "artlist.io",
+      "visits": 11650000,
+      "mom": -5.41,
+      "search": 10.4,
+      "direct": 42.6,
+      "source": "https://vaneform.com/e/artlist-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Creator digital asset and generative AI platform combining licensed music/SFX/footage with AI video, image, and voiceover tools."
+    },
+    {
+      "name": "Civitai",
+      "domain": "civitai.com",
+      "visits": 6820000,
+      "mom": -2.07,
+      "search": 20.4,
+      "direct": 52.9,
+      "source": "https://vaneform.com/e/civitai-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Open-model AI art community and hosted generator supporting custom checkpoints, LoRAs, images, videos, and 3D assets."
+    },
+    {
+      "name": "Leonardo.ai",
+      "domain": "leonardo.ai",
+      "visits": 6790000,
+      "mom": -11.06,
+      "search": 33.8,
+      "direct": 42.9,
+      "source": "https://vaneform.com/e/leonardo-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Generative AI platform for production-quality images, concept art, upscaling, and video using token-based plans."
+    },
+    {
+      "name": "Runway",
+      "domain": "runwayml.com",
+      "visits": 6340000,
+      "mom": -15.47,
+      "search": 8.1,
+      "direct": 45.3,
+      "source": "https://vaneform.com/e/runwayml-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Flagship AI video, image, and editing suite (Gen-4.5) built for creative professionals, studios, and enterprise teams."
+    },
+    {
+      "name": "Krea",
+      "domain": "krea.ai",
+      "visits": 4870000,
+      "mom": 6.23,
+      "search": 37.7,
+      "direct": 46.2,
+      "source": "https://vaneform.com/e/krea-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Real-time AI creative suite aggregating image, video, 3D, and enhancement tools with unified compute units."
+    },
+    {
+      "name": "Fal",
+      "domain": "fal.ai",
+      "visits": 3340000,
+      "mom": 7.98,
+      "search": 22.1,
+      "direct": 59.1,
+      "source": "https://vaneform.com/e/fal-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Generative media developer infrastructure and multi-model API/MCP platform competing directly with idea.ai/platform."
+    },
+    {
+      "name": "NightCafe",
+      "domain": "nightcafe.studio",
+      "visits": 2420000,
+      "mom": -12.34,
+      "search": 17.9,
+      "direct": 60.6,
+      "source": "https://vaneform.com/e/nightcafe-studio",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Consumer AI art generator and daily community challenge platform using multi-model credit subscriptions."
+    },
+    {
+      "name": "Kling AI",
+      "domain": "klingai.com",
+      "visits": 2120000,
+      "mom": 6.74,
+      "search": 18.6,
+      "direct": 57.5,
+      "source": "https://vaneform.com/e/klingai-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "First-party AI video and image generation platform (Kling V3/4.0) also distributed as a flagship model inside idea.ai."
+    },
+    {
+      "name": "Dzine",
+      "domain": "dzine.ai",
+      "visits": 539620,
+      "mom": -7.29,
+      "search": 21.5,
+      "direct": 60.8,
+      "source": "https://vaneform.com/e/dzine-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "All-in-one AI design and video suite targeting creators, e-commerce sellers, and agencies with canvas editing and lip-sync."
+    }
+  ]
+}

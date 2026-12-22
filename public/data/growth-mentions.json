@@ -1,0 +1,604 @@
+{
+  "checkedAt": "2026-12-22",
+  "contentPages": [
+    [
+      "Homepage — Tools for the new creative class",
+      "홈페이지 — 새로운 크리에이티브 계층을 위한 도구",
+      "https://www.idea.ai/"
+    ],
+    [
+      "Pricing & Coin Plans",
+      "요금제 및 코인 플랜",
+      "https://www.idea.ai/pricing"
+    ],
+    [
+      "About Us — Company, Team & Key Facts",
+      "회사 소개 — 팀, 지표 및 핵심 정보",
+      "https://www.idea.ai/about"
+    ],
+    [
+      "AI Models Directory (Image, Video, Audio & 3D)",
+      "AI 모델 디렉토리 (이미지·비디오·오디오·3D)",
+      "https://www.idea.ai/models"
+    ],
+    [
+      "GenAI API Platform",
+      "GenAI API 플랫폼",
+      "https://www.idea.ai/platform"
+    ],
+    [
+      "GenAI API Pricing & Coin Rates",
+      "GenAI API 요금 및 모델별 코인 단가",
+      "https://www.idea.ai/platform/pricing"
+    ],
+    [
+      "GenAI API Model Catalog (51 Models)",
+      "GenAI API 모델 카탈로그 (51개 모델)",
+      "https://www.idea.ai/platform/models"
+    ],
+    [
+      "idea.ai MCP Server & Docs",
+      "idea.ai MCP 서버 및 문서",
+      "https://www.idea.ai/mcp"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Higgsfield",
+      "price": "From $19/mo (Starter)",
+      "free": [
+        "AI-native video and image creative suite focused on cinematic camera control, visual effects, and creator workflows.",
+        "시네마틱 카메라 제어와 영상 특수효과 워크플로우에 강점을 둔 AI 네이티브 비디오·이미지 크리에이티브 스위트."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://higgsfield.ai/pricing",
+      "note": [
+        "AI-native video and image creative suite focused on cinematic camera control, visual effects, and creator workflows.",
+        "시네마틱 카메라 제어와 영상 특수효과 워크플로우에 강점을 둔 AI 네이티브 비디오·이미지 크리에이티브 스위트."
+      ]
+    },
+    {
+      "name": "OpenArt",
+      "price": "$14/mo (Starter; $13/mo annual)",
+      "free": [
+        "Multi-model AI creator studio offering image, video, audio generation, consistent characters, and workflow templates.",
+        "이미지·비디오·오디오 생성과 일관된 캐릭터 및 워크플로우 템플릿을 제공하는 멀티모델 AI 크리에이터 스튜디오."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://openart.ai/pricing",
+      "note": [
+        "Multi-model AI creator studio offering image, video, audio generation, consistent characters, and workflow templates.",
+        "이미지·비디오·오디오 생성과 일관된 캐릭터 및 워크플로우 템플릿을 제공하는 멀티모델 AI 크리에이터 스튜디오."
+      ]
+    },
+    {
+      "name": "SeaArt AI",
+      "price": "Free / VIP from ~$5.99-$9.99/mo",
+      "free": [
+        "Consumer AI creativity community and generation hub for images, video, character chat, and workflow apps.",
+        "이미지·비디오·캐릭터 챗과 워크플로우 앱을 결합한 대중형 AI 창작 커뮤니티 및 생성 허브."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.seaart.ai/pricing",
+      "note": [
+        "Consumer AI creativity community and generation hub for images, video, character chat, and workflow apps.",
+        "이미지·비디오·캐릭터 챗과 워크플로우 앱을 결합한 대중형 AI 창작 커뮤니티 및 생성 허브."
+      ]
+    },
+    {
+      "name": "Artlist",
+      "price": "From $9.99/mo (Music/SFX) / $39.99+/mo (Max, annual)",
+      "free": [
+        "Creator digital asset and generative AI platform combining licensed music/SFX/footage with AI video, image, and voiceover tools.",
+        "라이선스 음원·효과음·스톡 영상에 AI 비디오·이미지·보이스오버 도구를 결합한 크리에이터 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://artlist.io/pricing",
+      "note": [
+        "Creator digital asset and generative AI platform combining licensed music/SFX/footage with AI video, image, and voiceover tools.",
+        "라이선스 음원·효과음·스톡 영상에 AI 비디오·이미지·보이스오버 도구를 결합한 크리에이터 플랫폼."
+      ]
+    },
+    {
+      "name": "Civitai",
+      "price": "$10/mo (Bronze) - $50/mo (Gold)",
+      "free": [
+        "Open-model AI art community and hosted generator supporting custom checkpoints, LoRAs, images, videos, and 3D assets.",
+        "커스텀 모델·LoRA 공유와 호스팅 기반 이미지·비디오·3D 생성을 지원하는 오픈모델 AI 아트 커뮤니티."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://civitai.com/pricing",
+      "note": [
+        "Open-model AI art community and hosted generator supporting custom checkpoints, LoRAs, images, videos, and 3D assets.",
+        "커스텀 모델·LoRA 공유와 호스팅 기반 이미지·비디오·3D 생성을 지원하는 오픈모델 AI 아트 커뮤니티."
+      ]
+    },
+    {
+      "name": "Leonardo.ai",
+      "price": "Free / $12/mo (Essential; $10/mo annual)",
+      "free": [
+        "Generative AI platform for production-quality images, concept art, upscaling, and video using token-based plans.",
+        "토큰 기반 요금제로 고품질 이미지, 콘셉트 아트, 업스케일링, 비디오 생성을 제공하는 생성형 AI 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://leonardo.ai/pricing",
+      "note": [
+        "Generative AI platform for production-quality images, concept art, upscaling, and video using token-based plans.",
+        "토큰 기반 요금제로 고품질 이미지, 콘셉트 아트, 업스케일링, 비디오 생성을 제공하는 생성형 AI 플랫폼."
+      ]
+    },
+    {
+      "name": "Runway",
+      "price": "Free / $15/mo (Standard; $12/mo annual)",
+      "free": [
+        "Flagship AI video, image, and editing suite (Gen-4.5) built for creative professionals, studios, and enterprise teams.",
+        "전문 크리에이터와 스튜디오를 위한 대표 AI 비디오(Gen-4.5)·이미지·편집 스위트."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://runway.com/pricing",
+      "note": [
+        "Flagship AI video, image, and editing suite (Gen-4.5) built for creative professionals, studios, and enterprise teams.",
+        "전문 크리에이터와 스튜디오를 위한 대표 AI 비디오(Gen-4.5)·이미지·편집 스위트."
+      ]
+    },
+    {
+      "name": "Krea",
+      "price": "Free / $9/mo (Basic; $5/mo annual)",
+      "free": [
+        "Real-time AI creative suite aggregating image, video, 3D, and enhancement tools with unified compute units.",
+        "이미지·비디오·3D 및 화질 개선 도구를 통합 컴퓨트 유닛으로 제공하는 실시간 AI 크리에이티브 스위트."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.krea.ai/pricing",
+      "note": [
+        "Real-time AI creative suite aggregating image, video, 3D, and enhancement tools with unified compute units.",
+        "이미지·비디오·3D 및 화질 개선 도구를 통합 컴퓨트 유닛으로 제공하는 실시간 AI 크리에이티브 스위트."
+      ]
+    },
+    {
+      "name": "Fal",
+      "price": "Pay-per-use (H100 from $2.49/hr; per-call model API)",
+      "free": [
+        "Generative media developer infrastructure and multi-model API/MCP platform competing directly with idea.ai/platform.",
+        "idea.ai/platform과 직접 경쟁하는 생성형 미디어 개발자 인프라 및 멀티모델 API·MCP 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://fal.ai/pricing",
+      "note": [
+        "Generative media developer infrastructure and multi-model API/MCP platform competing directly with idea.ai/platform.",
+        "idea.ai/platform과 직접 경쟁하는 생성형 미디어 개발자 인프라 및 멀티모델 API·MCP 플랫폼."
+      ]
+    },
+    {
+      "name": "NightCafe",
+      "price": "Free / from $7.49/mo (AI Beginner)",
+      "free": [
+        "Consumer AI art generator and daily community challenge platform using multi-model credit subscriptions.",
+        "멀티모델 크레딧 구독과 커뮤니티 챌린지 중심의 소비자용 AI 아트 생성 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://creator.nightcafe.studio/pro",
+      "note": [
+        "Consumer AI art generator and daily community challenge platform using multi-model credit subscriptions.",
+        "멀티모델 크레딧 구독과 커뮤니티 챌린지 중심의 소비자용 AI 아트 생성 플랫폼."
+      ]
+    },
+    {
+      "name": "Kling AI",
+      "price": "Free / Standard from ~$8.80-$10/mo ($6.99 1st mo)",
+      "free": [
+        "First-party AI video and image generation platform (Kling V3/4.0) also distributed as a flagship model inside idea.ai.",
+        "idea.ai 내 핵심 모델로도 탑재된 Kling V3/4.0 기반의 AI 비디오·이미지 생성 플랫폼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://kling.ai/",
+      "note": [
+        "First-party AI video and image generation platform (Kling V3/4.0) also distributed as a flagship model inside idea.ai.",
+        "idea.ai 내 핵심 모델로도 탑재된 Kling V3/4.0 기반의 AI 비디오·이미지 생성 플랫폼."
+      ]
+    },
+    {
+      "name": "Dzine",
+      "price": "$8.99/mo (Starter; $7/mo annual)",
+      "free": [
+        "All-in-one AI design and video suite targeting creators, e-commerce sellers, and agencies with canvas editing and lip-sync.",
+        "캔버스 편집과 립싱크 비디오로 크리에이터·이커머스·에이전시를 겨냥한 올인원 AI 디자인·비디오 스위트."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.dzine.ai/pricing/",
+      "note": [
+        "All-in-one AI design and video suite targeting creators, e-commerce sellers, and agencies with canvas editing and lip-sync.",
+        "캔버스 편집과 립싱크 비디오로 크리에이터·이커머스·에이전시를 겨냥한 올인원 AI 디자인·비디오 스위트."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "idea.ai grew from $0 to $16M ARR in 9 months (ARR Club Signal)",
+        "idea.ai 9개월 만에 ARR 0→1,600만 달러 성장 시그널 (ARR Club)"
+      ],
+      "url": "https://www.arr.club/signal/idea-ai-grew-from-0-to-16m-arr-in-9-months",
+      "note": [
+        "ARR Club tracks idea.ai (operated by Creative Fabrica B.V.) reaching $16M reported ARR in 9 months across AI video, image, audio, and 3D.",
+        "ARR Club은 Creative Fabrica B.V.가 운영하는 idea.ai가 9개월 만에 ARR 1,600만 달러를 기록했다고 보도했습니다."
+      ]
+    },
+    {
+      "title": [
+        "Creative Fabrica Launches Ad Campaign Generator, Unveiling a New Era of Marketing Tools in Studio AI",
+        "Creative Fabrica, Studio AI 광고 캠페인 생성기 및 VEED 자막 도구 출시"
+      ],
+      "url": "https://natlawreview.com/press-releases/creative-fabrica-launches-ad-campaign-generator-unveiling-new-era-marketing",
+      "note": [
+        "Official press release detailing Creative Fabrica expanding Studio AI with an Ad Campaign Generator and VEED-powered AI Subtitle Generator.",
+        "Studio AI 내 멀티플랫폼 광고 캠페인 생성기와 VEED 기반 AI 자막 도구 출시를 다룬 공식 보도자료입니다."
+      ]
+    },
+    {
+      "title": [
+        "idea.ai Instagram Giveaway Terms & Conditions (Creative Fabrica Help Center)",
+        "idea.ai 인스타그램 기브어웨이 공식 약관 (Creative Fabrica 고객센터)"
+      ],
+      "url": "https://help.creativefabrica.com/hc/en-us/articles/30874243671324-idea-ai-Instagram-Giveaway-Terms-Conditions",
+      "note": [
+        "Official Creative Fabrica support article documenting idea.ai Instagram creator/community giveaway promotions.",
+        "idea.ai 인스타그램 프로모션 운영과 모회사 Creative Fabrica 연계를 확인시켜 주는 공식 고객센터 문서입니다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "YouTube (@idea.ai.official)",
+      "url": "https://www.youtube.com/@idea.ai.official",
+      "kind": [
+        "Official profile",
+        "공식 유튜브 채널 (구독자 1.93K, 동영상 31개)"
+      ]
+    },
+    {
+      "name": "Instagram (@idea.ai)",
+      "url": "https://www.instagram.com/idea.ai",
+      "kind": [
+        "Official profile",
+        "공식 인스타그램"
+      ]
+    },
+    {
+      "name": "X (@officialidea_ai)",
+      "url": "https://x.com/officialidea_ai",
+      "kind": [
+        "Official profile",
+        "공식 X(트위터)"
+      ]
+    },
+    {
+      "name": "Facebook (idea.ai.official)",
+      "url": "https://www.facebook.com/idea.ai.official/",
+      "kind": [
+        "Official profile",
+        "공식 페이스북"
+      ]
+    },
+    {
+      "name": "Trustpilot (idea.ai)",
+      "url": "https://www.trustpilot.com/review/idea.ai",
+      "kind": [
+        "Review profile",
+        "트러스트파일럿 리뷰 프로필"
+      ]
+    },
+    {
+      "name": "Greenhouse Careers (Creative Fabrica / idea.ai)",
+      "url": "https://job-boards.eu.greenhouse.io/creativefabrica/jobs/5033044101",
+      "kind": [
+        "Official hiring page",
+        "공식 채용 페이지"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Model-Specific Creator Landing Pages vs Homepage",
+        "모델별 전용 크리에이터 랜딩 vs 일반 홈 비교"
+      ],
+      "body": [
+        "idea.ai hosts 30+ flagship video, image, audio, and 3D models, so sending YouTube or TikTok model-demo traffic to a generic homepage dilutes intent.",
+        "idea.ai는 30종 이상의 영상·이미지·오디오·3D 모델을 제공하므로 모델 리뷰 유입 트래픽을 일반 홈으로 보내면 전환 의도가 분산됩니다."
+      ],
+      "hypothesis": [
+        "Routing creator links directly to Seedance 2.5, Kling 4.0, or Nano Banana 2 interactive landing pages will lift signup and first-prompt activation.",
+        "크리에이터 링크를 Seedance 2.5, Kling 4.0, Nano Banana 2 전용 체험 랜딩으로 연결하면 가입과 첫 생성 전환율이 상승할 것입니다."
+      ],
+      "test": [
+        "50/50 URL split across 20 active creator links for 21 days (min 2,000 sessions per arm).",
+        "활성 크리에이터 링크 20개에서 21일간 50:50 URL 분기 테스트(그룹당 최소 2,000세션)."
+      ],
+      "kpi": [
+        "Signup conversion rate & first-prompt rate",
+        "가입 전환율 및 첫 프롬프트 실행률"
+      ],
+      "guardrail": [
+        "Paid trial-to-subscription conversion & bounce rate",
+        "유료 구독 전환율 및 이탈률"
+      ],
+      "evidence": {
+        "reviewTopics": [
+          "onboarding",
+          "models"
+        ],
+        "pages": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Hybrid Fee + Awin Rev-Share vs Flat Fee Only",
+        "고정비+Awin 수익쉐어 하이브리드 vs 고정비 단독"
+      ],
+      "body": [
+        "High-demand AI creators quote steep flat fees while pure commission pitches suffer low reply rates from established YouTube and TikTok channels.",
+        "인기 AI 크리에이터는 높은 고정비를 요구하는 반면 순수 커미션 단독 제안은 대형 채널의 응답률이 낮습니다."
+      ],
+      "hypothesis": [
+        "Offering a lower guaranteed base fee paired with tiered Awin recurring commissions will close more creators while keeping blended CPA below target.",
+        "낮은 기본 고정비에 Awin 단계별 커미션을 결합하면 계약 성사율을 높이면서 혼합 CPA를 목표 이하로 유지할 수 있습니다."
+      ],
+      "test": [
+        "Alternate offer structures across 60 qualified mid-tier creator negotiations over 30 days.",
+        "30일간 중견 크리에이터 협상 60건에 두 가지 보상 구조를 교차 제시해 비교합니다."
+      ],
+      "kpi": [
+        "Deal close rate & blended CPA",
+        "계약 성사율 및 혼합 CPA"
+      ],
+      "guardrail": [
+        "90-day net ROAS >= 2.0x",
+        "90일 순 ROAS 2.0배 이상 유지"
+      ],
+      "evidence": {
+        "reviewTopics": [
+          "affiliate",
+          "pricing"
+        ]
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Transparent Trial Coin Disclosure on Referral Landers",
+        "추천 랜딩 내 투명한 체험 코인·결제 안내"
+      ],
+      "body": [
+        "Public Trustpilot and Reddit reviews of idea.ai show user friction when trial coin limits and annual auto-renewals feel unexpected.",
+        "공개 Trustpilot 및 Reddit 리뷰에서 체험 코인 소진 후 연간 자동 결제 전환에 대한 불만이 반복적으로 관측됩니다."
+      ],
+      "hypothesis": [
+        "Adding clear coin allowance and renewal timing badges to creator landing pages will cut early refunds without hurting net paid subscriptions.",
+        "크리에이터 유입 랜딩에 코인 제공량과 갱신 시점을 명확히 표기하면 순 유료 구독을 유지하면서 초기 환불률을 낮출 수 있습니다."
+      ],
+      "test": [
+        "A/B test clear coin-tier badge vs control lander across affiliate traffic for 28 days.",
+        "제휴 유입 트래픽 대상 28일간 명확한 코인·갱신 배지 노출 안과 기존 안을 A/B 테스트합니다."
+      ],
+      "kpi": [
+        "Net retained paid subscriptions (30d)",
+        "30일 순 유지 유료 구독 수"
+      ],
+      "guardrail": [
+        "Refund rate and support ticket volume",
+        "환불률 및 결제 문의 CS 건수"
+      ],
+      "evidence": {
+        "reviewTopics": [
+          "pricing",
+          "trial",
+          "billing"
+        ]
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "AI-Personalized Follow-Up & Model Hook Sequence",
+        "AI 맞춤 팔로업 및 신규 모델 훅 시퀀스"
+      ],
+      "body": [
+        "Cold outreach to busy YouTube and X creators often stalls after pitch one unless follow-ups reference their recent content and latest model drops.",
+        "유튜브와 X 크리에이터 대상 콜드 아웃리치는 최근 영상과 신규 모델 훅을 반영한 후속 연락이 없으면 첫 제안에서 멈추기 쉽습니다."
+      ],
+      "hypothesis": [
+        "A 3-step AI-assisted follow-up referencing a creator's recent video plus a Seedance 2.5 or Kling 4.0 hook will double reply rates.",
+        "크리에이터의 최근 콘텐츠와 Seedance 2.5·Kling 4.0 훅을 결합한 3단계 AI 팔로업 시퀀스가 답장률을 2배 높일 것입니다."
+      ],
+      "test": [
+        "Split 200 cold prospects into 3-step personalized sequence vs standard 1-step follow-up for 14 days.",
+        "신규 발굴 200명을 14일간 3단계 맞춤 시퀀스와 일반 1회 팔로업 그룹으로 나누어 실험합니다."
+      ],
+      "kpi": [
+        "Positive reply rate & calls booked",
+        "긍정 회신율 및 미팅·협상 전환 수"
+      ],
+      "guardrail": [
+        "Unsubscribe or spam complaint rate < 1%",
+        "수신 거부 및 스팸 신고율 1% 미만"
+      ],
+      "evidence": {
+        "reviewTopics": [
+          "outreach"
+        ]
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Dormant Affiliate Reactivation via Ready-Made Briefs",
+        "즉시 사용 브리프 기반 휴면 어필리에이트 활성화"
+      ],
+      "body": [
+        "Many newly recruited affiliates sign up for tracking links but never publish because scripting an AI demo from scratch takes effort.",
+        "트래킹 링크를 발급받은 다수의 어필리에이트가 데모 영상 기획 부담으로 첫 게시물 발행을 미루고 있습니다."
+      ],
+      "hypothesis": [
+        "Sending dormant partners a 3-scene Nano Banana 2 + Kling 4.0 UGC script and pre-rendered b-roll will activate more first posts than a generic reminder.",
+        "휴면 파트너에게 3컷 구성의 Nano Banana 2 + Kling 4.0 스크립트와 참고 소스를 함께 보내면 일반 리마인드보다 첫 발행률이 높아질 것입니다."
+      ],
+      "test": [
+        "Split inactive affiliates (>14 days post-signup) 50/50 into script-kit email vs standard newsletter for 21 days.",
+        "가입 14일 경과 미발행 어필리에이트를 21일간 스크립트 키트 발송군과 일반 뉴스레터군으로 50:50 분할 테스트합니다."
+      ],
+      "kpi": [
+        "First-click & first-post activation rate",
+        "첫 클릭 발생률 및 첫 게시물 발행률"
+      ],
+      "guardrail": [
+        "Affiliate unsubscribe rate",
+        "어필리에이트 수신 거부율"
+      ],
+      "evidence": {
+        "reviewTopics": [
+          "affiliate"
+        ]
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand & Studio",
+        "브랜드·스튜디오"
+      ],
+      "color": "#50627e",
+      "match": "idea\\.?ai|creative\\s*fabrica|studio"
+    },
+    {
+      "id": "video-models",
+      "name": [
+        "AI Video Models",
+        "AI 영상 모델"
+      ],
+      "color": "#c2410c",
+      "match": "seedance|kling|wan|hailuo|runway|veo|video"
+    },
+    {
+      "id": "image-models",
+      "name": [
+        "AI Image & Editing",
+        "AI 이미지·편집"
+      ],
+      "color": "#2563eb",
+      "match": "nano\\s*banana|flux|ideogram|image|upscal|background|vector|svg"
+    },
+    {
+      "id": "audio-3d",
+      "name": [
+        "Audio & 3D Tools",
+        "오디오·3D 툴"
+      ],
+      "color": "#7c3aed",
+      "match": "audio|music|speech|sound|lyria|3d"
+    },
+    {
+      "id": "affiliate-creator",
+      "name": [
+        "Creator & Affiliate",
+        "크리에이터·제휴"
+      ],
+      "color": "#d97706",
+      "match": "affiliate|awin|influencer|creator|ugc|youtube|tiktok|thumbnail"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#6b7280",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "video-models",
+    "image-models",
+    "audio-3d",
+    "affiliate-creator",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

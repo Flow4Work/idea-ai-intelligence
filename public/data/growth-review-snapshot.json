@@ -1,0 +1,303 @@
+{
+  "checkedAt": "2026-12-22",
+  "ratings": [
+    {
+      "companyId": "idea-ai",
+      "company": "idea.ai",
+      "platform": "Trustpilot",
+      "rating": 4.2,
+      "reviewCount": 264,
+      "url": "https://www.trustpilot.com/review/idea.ai",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": 18,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 78
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "tp-6b28b8146686b385",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b28b8146686b385aaa67b2e",
+      "rating": 5,
+      "titleI18n": [
+        "I had an unexpected payment issue and…",
+        "예기치 않은 결제 문제가 있었지만 빠르게 해결됨"
+      ],
+      "summary": [
+        "Alex from customer support kindly and quickly resolved an unexpected payment issue.",
+        "예기치 않은 결제 문제가 있었으나 고객지원팀 Alex가 친절하고 신속하게 해결해 주었습니다."
+      ]
+    },
+    {
+      "id": "tp-6b278f1583b6bf59",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b278f1583b6bf5930c12d4b",
+      "rating": 1,
+      "titleI18n": [
+        "ABSOLUTLY STAY AWAY FROM THEIR SERVICE",
+        "무료 체험 중 $59 즉시 청구 및 환불 지연 불만"
+      ],
+      "summary": [
+        "User reports being charged $59 immediately when starting a free trial and struggling in email loops to obtain a refund.",
+        "무료 체험을 시도하자마자 $59가 즉시 청구되었고 환불 및 카드 삭제 요청이 지연되었다는 1점 리뷰입니다."
+      ]
+    },
+    {
+      "id": "tp-6b26b92b6e6bd641",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b26b92b6e6bd641edfd1704",
+      "rating": 5,
+      "titleI18n": [
+        "The customer service is very responsive.",
+        "매우 신속한 고객 응대"
+      ],
+      "summary": [
+        "Reviewer highlights that idea.ai customer service is very responsive.",
+        "고객지원팀의 응답 속도가 매우 빠르다고 평가했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b259c5ab2af69c0",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b259c5ab2af69c0115bc663",
+      "rating": 5,
+      "titleI18n": [
+        "Customer service is great resolved my…",
+        "구독 문제를 몇 분 만에 해결해 준 고객지원"
+      ],
+      "summary": [
+        "Support resolved a subscription issue within minutes without stress.",
+        "구독 관련 문제를 몇 분 만에 스트레스 없이 해결해 주었다고 평가했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b235bedc87574a7",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b235bedc87574a75d1b90f1",
+      "rating": 5,
+      "titleI18n": [
+        "Amazing and quick service",
+        "빠르고 훌륭한 서비스 응대"
+      ],
+      "summary": [
+        "Praised the staff for amazing and quick customer service.",
+        "스태프의 신속하고 친절한 응대에 만족감을 표했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b23045913f08f6a",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b23045913f08f6acfd3e037",
+      "rating": 5,
+      "titleI18n": [
+        "Very good at giving my refund and…",
+        "원활한 환불 처리와 친절한 응대"
+      ],
+      "summary": [
+        "Praised support agent Luciana for processing a refund smoothly and politely.",
+        "지원 담당자 Luciana가 환불 요청을 빠르고 친절하게 처리해 주었다고 남겼습니다."
+      ]
+    },
+    {
+      "id": "tp-6b2124e75ea6a481",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2124e75ea6a481a2ae0db8",
+      "rating": 1,
+      "titleI18n": [
+        "Was unaware that the free trial was…",
+        "무료 체험이 즉시 건너뛰어진 점을 인지하지 못함"
+      ],
+      "summary": [
+        "User reports being unaware that the free trial period was bypassed immediately.",
+        "무료 체험 기간이 즉시 건너뛰어져 결제된다는 점을 사전에 인지하지 못했다고 지적했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b20735dd3f7f44d",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b20735dd3f7f44da909330a",
+      "rating": 5,
+      "titleI18n": [
+        "Very helpful",
+        "질문에 빠르게 답변하고 문제를 해결해 줌"
+      ],
+      "summary": [
+        "Support answered questions and solved the user issue super fast.",
+        "질문에 빠르게 답하고 계좌/이용 문제를 신속히 해결해 주었다고 평가했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1faa3760322c15",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1faa3760322c15efadcd5c",
+      "rating": 5,
+      "titleI18n": [
+        "Creative Fabrica, the respectable company",
+        "실수 결제 건을 환불해 준 신뢰할 수 있는 회사"
+      ],
+      "summary": [
+        "Praised Creative Fabrica / idea.ai for refunding money transferred by mistake.",
+        "실수로 이체·결제된 금액에 대해 신속히 환불해 주어 신뢰감을 느꼈다고 남겼습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1f690f6626e42b",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b1f690f6626e42b43a421e1",
+      "rating": 5,
+      "titleI18n": [
+        "Fantastic customer service with a fast…",
+        "빠른 응답으로 즉시 해결된 고객지원"
+      ],
+      "summary": [
+        "Fast customer service response solved the user request straight away.",
+        "빠른 응답과 즉각적인 문제 해결에 높은 만족도를 표했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1f0179d6c2a5d2",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b1f0179d6c2a5d2908d03a1",
+      "rating": 1,
+      "titleI18n": [
+        "Creative Fabrica Grifters",
+        "코인 과금 구조 불명확 및 해지 후 재청구 불만"
+      ],
+      "summary": [
+        "User reports unexpected Coin charges per AI prompt and being billed again despite cancelling before Dec 13.",
+        "프롬프트마다 코인이 소모되는 구조가 불명확했고 해지 후에도 카드 재청구가 발생했다고 비판했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1f005eb1bbc776",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b1f005eb1bbc776896ea27a",
+      "rating": 5,
+      "titleI18n": [
+        "I submitted a refund request for a…",
+        "자동 청구 멤버십 환불 요청이 만족스럽게 처리됨"
+      ],
+      "summary": [
+        "Submitted a refund request for an automatically charged membership and received a satisfactory resolution.",
+        "자동 청구된 멤버십 환불 요청이 만족스럽게 처리되었다고 남겼습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1ee1b73e7fdc78",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b1ee1b73e7fdc78ac03bb01",
+      "rating": 5,
+      "titleI18n": [
+        "The customer support team is very kind…",
+        "친절하고 빠른 문제 해결"
+      ],
+      "summary": [
+        "Thanked the customer support team for resolving an issue kindly and quickly.",
+        "친절하고 도움을 주려는 고객지원팀 덕분에 문제가 빠르게 해결되었다고 남겼습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1e9d7c4a9070b5",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b1e9d7c4a9070b56231d6ec",
+      "rating": 5,
+      "titleI18n": [
+        "Problem was handled rapidly",
+        "신속한 문제 처리"
+      ],
+      "summary": [
+        "Short positive review noting the issue was handled rapidly by support.",
+        "문제가 매우 신속하게 처리되었다고 평가했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1df3b01c570e35",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1df3b01c570e359c260d52",
+      "rating": 1,
+      "titleI18n": [
+        "Who writes these reviews these people…",
+        "무료 체험 오인 유도 및 환불 거부 비판"
+      ],
+      "summary": [
+        "Reviewer criticizes misleading free trial expectations and refund refusal.",
+        "무료 체험 안내가 오해를 부르고 환불이 거절되었다며 강하게 비판했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1a9b1804335eb0",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b1a9b1804335eb01f6af1db",
+      "rating": 1,
+      "titleI18n": [
+        "They took over R1000 for a subscription I never accepted",
+        "체험 코인 소진 후 연간 구독 자동 전환 불만"
+      ],
+      "summary": [
+        "User reports being automatically charged over R1,000 for a yearly subscription after free trial coins ran out.",
+        "무료 체험 코인이 소진된 뒤 동의 없이 연간 구독으로 전환되어 1,000랜드 이상이 청구되었다고 불만을 남겼습니다."
+      ]
+    },
+    {
+      "id": "tp-6b14935534c1a726",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b14935534c1a726f6241502",
+      "rating": 1,
+      "titleI18n": [
+        "No way to contact support or cancel – requesting refund",
+        "해지 및 고객지원 연락 경로 찾기 어려움 호소"
+      ],
+      "summary": [
+        "User charged $85.74 CAD after forgetting to cancel trial and struggled to find a direct cancellation option or support contact.",
+        "체험 해지를 잊어 $85.74 CAD가 청구되었으나 사이트에서 해지 버튼과 지원 연락처를 찾기 어려웠다고 적었습니다."
+      ]
+    },
+    {
+      "id": "tp-6b1300a6de42be2b",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b1300a6de42be2b07a03cea",
+      "rating": 1,
+      "titleI18n": [
+        "Free trial bypassed and billed immediately",
+        "크레딧 수령 팝업 클릭 후 무료 체험 종료 및 즉시 과금"
+      ],
+      "summary": [
+        "After starting a 3-day free trial, a post-checkout credit claim pop-up bypassed the trial and billed $9.99 immediately.",
+        "3일 무료 체험 시작 직후 뜬 크레딧 수령 팝업의 세부 약관으로 인해 체험이 건너뛰어지고 $9.99가 즉시 결제되었다고 보고했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b10764e29bb8347",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b10764e29bb834735c26dd0",
+      "rating": 1,
+      "titleI18n": [
+        "Unknowingly Charged for an Annual Subscription – Customer Support Refused My Refund!",
+        "프로모션 코인 안내 후 $59.88 연간 결제 및 환불 거절"
+      ],
+      "summary": [
+        "User reports trial coins and paid coins being pooled in one balance and an unexpected $59.88 annual charge without clear second confirmation.",
+        "무료·유료 코인이 단일 잔액에 합산 표시되어 인지하지 못한 채 $59.88 연간 요금이 청구되었고 환불이 거절되었다고 상세히 기록했습니다."
+      ]
+    },
+    {
+      "id": "tp-6b0eb219e75088a5",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b0eb219e75088a5fa5df08b",
+      "rating": 2,
+      "titleI18n": [
+        "Good products, but beware of subscription and cancellation issues",
+        "제품은 좋으나 해지 후 재갱신 결제 주의 필요"
+      ],
+      "summary": [
+        "Reviewer likes the creative tools themselves but reports repeated unexpected renewal charges after cancelling, requiring multiple follow-ups for refunds.",
+        "제품 기능 자체는 만족스럽지만 해지 후에도 자동 갱신이 청구되어 여러 차례 환불을 요청해야 했다고 2점을 남겼습니다."
+      ]
+    }
+  ]
+}

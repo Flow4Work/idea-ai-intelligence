@@ -1,0 +1,55 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://job-boards.eu.greenhouse.io/creativefabrica/jobs/5033044101",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "creator_landing_view",
+      "First landing page view carrying creator UTM or ref slug",
+      "client",
+      "ref_code,utm_source,channel,model_slug"
+    ],
+    [
+      "model_demo_prompt",
+      "Visitor runs first prompt on Seedance, Kling, or Nano Banana",
+      "client",
+      "model_id,media_type,ref_code"
+    ],
+    [
+      "signup_started",
+      "User opens account creation flow from tool or landing",
+      "client",
+      "ref_code,entry_point,locale"
+    ],
+    [
+      "signup_completed",
+      "New idea.ai account created and verified",
+      "server",
+      "user_id,ref_code,awin_click_id,channel"
+    ],
+    [
+      "trial_started",
+      "User activates trial coin allocation",
+      "server",
+      "user_id,plan_id,trial_coins,ref_code"
+    ],
+    [
+      "subscription_converted",
+      "Trial or free user converts to paid subscription",
+      "server",
+      "user_id,plan_tier,billing_cycle,revenue_usd,ref_code"
+    ],
+    [
+      "awin_conversion_fired",
+      "Server postback sent to Awin for qualified subscription",
+      "server",
+      "awin_click_id,commission_tier,order_value"
+    ],
+    [
+      "repeat_partner_campaign",
+      "Returning creator publishes follow-up model campaign",
+      "server",
+      "partner_id,campaign_id,model_launch,deliverable_type"
+    ]
+  ]
+}
