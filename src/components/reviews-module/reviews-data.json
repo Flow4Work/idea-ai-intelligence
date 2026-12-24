@@ -734,106 +734,6 @@
       "collectedAt": "2026-12-22"
     },
     {
-      "id": "appstore-14086036758",
-      "companyId": "freepik",
-      "company": "Freepik (Magnific)",
-      "platform": "App Store",
-      "rating": 1,
-      "date": "2026-05-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Purchase Error",
-      "titleI18n": [
-        "Purchase Error",
-        "[Freepik/Magnific] Purchase Error"
-      ],
-      "summary": [
-        "I purchased Premium with itune account, for 24 $ but nothing happen, it's still free version. Fix it ASAP. Or u're liar company",
-        "앱 접속 불가·반복 로그아웃·기능 오류 불만 (App Store 1–2점 리뷰)."
-      ],
-      "text": "I purchased Premium with itune account, for 24 $ but nothing happen, it's still free version. Fix it ASAP. Or u're liar company",
-      "topic": "reliability",
-      "url": "https://itunes.apple.com/us/review?id=1664092086&type=Purple%20Software",
-      "listingUrl": "https://itunes.apple.com/us/review?id=1664092086&type=Purple%20Software",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "appstore-14069676714",
-      "companyId": "freepik",
-      "company": "Freepik (Magnific)",
-      "platform": "App Store",
-      "rating": 1,
-      "date": "2026-05-15",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "DO NOT BUY ANYTHING FROM THESE PEOPLE.",
-      "titleI18n": [
-        "DO NOT BUY ANYTHING FROM THESE PEOPLE.",
-        "[Freepik/Magnific] DO NOT BUY ANYTHING FROM THESE PEOPLE."
-      ],
-      "summary": [
-        "I purchased a premium subscription through Apple, only to never activate in the app. I’ve spent hours troubleshooting, talking to Apple support, debugging requests coming from t...",
-        "유료 구독·크레딧 활성화 오류 및 결제·환불 대응 불만 (App Store 1–2점 리뷰)."
-      ],
-      "text": "I purchased a premium subscription through Apple, only to never activate in the app. I’ve spent hours troubleshooting, talking to Apple support, debugging requests coming from t...",
-      "topic": "pricing",
-      "url": "https://itunes.apple.com/us/review?id=1664092086&type=Purple%20Software",
-      "listingUrl": "https://itunes.apple.com/us/review?id=1664092086&type=Purple%20Software",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "appstore-14068426392",
-      "companyId": "freepik",
-      "company": "Freepik (Magnific)",
-      "platform": "App Store",
-      "rating": 1,
-      "date": "2026-05-15",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Not received my tokens!",
-      "titleI18n": [
-        "Not received my tokens!",
-        "[Freepik/Magnific] Not received my tokens!"
-      ],
-      "summary": [
-        "I paid for a subscription and not received my tokens and even I can't refund! no support no help!!",
-        "유료 구독·크레딧 활성화 오류 및 결제·환불 대응 불만 (App Store 1–2점 리뷰)."
-      ],
-      "text": "I paid for a subscription and not received my tokens and even I can't refund! no support no help!!",
-      "topic": "pricing",
-      "url": "https://itunes.apple.com/us/review?id=1664092086&type=Purple%20Software",
-      "listingUrl": "https://itunes.apple.com/us/review?id=1664092086&type=Purple%20Software",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "appstore-14036232162",
-      "companyId": "freepik",
-      "company": "Freepik (Magnific)",
-      "platform": "App Store",
-      "rating": 1,
-      "date": "2026-05-06",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Doesnt work and cannot refund my money",
-      "titleI18n": [
-        "Doesnt work and cannot refund my money",
-        "[Freepik/Magnific] Doesnt work and cannot refund my money"
-      ],
-      "summary": [
-        "App doesnt work, keeps throwing error",
-        "유료 구독·크레딧 활성화 오류 및 결제·환불 대응 불만 (App Store 1–2점 리뷰)."
-      ],
-      "text": "App doesnt work, keeps throwing error",
-      "topic": "pricing",
-      "url": "https://itunes.apple.com/us/review?id=1664092086&type=Purple%20Software",
-      "listingUrl": "https://itunes.apple.com/us/review?id=1664092086&type=Purple%20Software",
-      "collectedAt": "2026-12-22"
-    },
-    {
       "id": "pr-cf-wendy",
       "companyId": "creative-fabrica",
       "company": "Creative Fabrica",
@@ -933,7 +833,7 @@
     "checkedAt": "2026-12-22",
     "pages": [],
     "counts": {
-      "freepik": 12,
+      "freepik": 8,
       "creative-fabrica": 1
     }
   },
